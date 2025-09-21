@@ -1,0 +1,10 @@
+{
+    "name": "CustomCommandsPlugin",
+    "displayName": "Custom Commands Plugin",
+    "author": "YourName",
+    "description": "Adds custom commands for Mindustry server",
+    "version": "1.0",
+    "minGameVersion": "151.1",
+    "hidden": false,
+    "java": true
+}
